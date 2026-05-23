@@ -1,0 +1,63 @@
+#################### default parameters ################################
+
+logo = "images/logo.png"
+
+# meta data
+author = "Thiên Bảo"
+
+description = "Website nhà hàng được xây dựng bằng Hugo"
+
+# google analytics ID
+google_analitycs_id = ""
+
+# mainSections
+main_sections = ["post"]
+
+# copyright
+copyright = "Bản quyền © 2026 Thiên Bảo - Thiết kế và phát triển bằng Hugo"
+
+
+
+############################# Plugins ##############################
+
+# CSS Plugins
+[[plugins.css]]
+URL = "css/bootstrap.min.css"
+
+[[plugins.css]]
+URL = "css/slick.css"
+
+[[plugins.css]]
+URL = "css/font-awesome.min.css"
+
+[[plugins.css]]
+URL = "css/animate.min.css"
+
+[[plugins.css]]
+URL = "css/venobox.css"
+
+[[plugins.css]]
+URL = "css/main.css"
+
+[[plugins.css]]
+URL = "css/responsive.css"
+
+
+# JS Plugins
+[[plugins.js]]
+URL = "js/jquery.min.js"
+
+[[plugins.js]]
+URL = "js/bootstrap.min.js"
+
+[[plugins.js]]
+URL = "js/slick.min.js"
+
+[[plugins.js]]
+URL = "js/wow.min.js"
+
+[[plugins.js]]
+URL = "js/venobox.min.js"
+
+[[plugins.js]]
+URL = "js/main.js"

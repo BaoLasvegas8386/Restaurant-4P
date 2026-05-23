@@ -1,0 +1,76 @@
+# Preloader
+[params.preloader]
+enable = false
+preloader = ""
+
+
+############################ Markup ##############################
+[markup]
+[markup.goldmark.renderer]
+unsafe = true
+
+
+################################### Footer ############################
+[params.footer]
+enable = true
+contactInfoTitle = "THÔNG TIN <span>LIÊN HỆ</span>"
+blogTitle = "BÀI VIẾT <span>MỚI NHẤT</span>"
+galleryTitle = "THƯ VIỆN <span>HÌNH ẢNH</span>"
+socialTitle = "THEO DÕI <span>CHÚNG TÔI</span>"
+
+############################ footer contact item
+[[params.footer.contactItem]]
+title = "Điện thoại"
+icon = "fa fa-phone"
+content = "0123 456 789"
+link = "tel:0123456789"
+
+[[params.footer.contactItem]]
+title = "Địa chỉ"
+icon = "fa fa-map-marker"
+content = "Biên Hòa, Đồng Nai, Việt Nam"
+link = "https://maps.google.com"
+
+[[params.footer.contactItem]]
+title = "Email"
+icon = "fa fa-envelope"
+content = "thienbao@example.com"
+link = "mailto:thienbao@example.com"
+
+######################### footer gallery
+[[params.footer.gallery]]
+image = "images/slider/slider-img-1.jpg"
+
+[[params.footer.gallery]]
+image = "images/slider/slider-img-2.jpg"
+
+[[params.footer.gallery]]
+image = "images/slider/slider-img-3.jpg"
+
+[[params.footer.gallery]]
+image = "images/slider/slider-img-4.jpg"
+
+[[params.footer.gallery]]
+image = "images/slider/slider-img-1.jpg"
+
+[[params.footer.gallery]]
+image = "images/slider/slider-img-2.jpg"
+
+######################## Social Icon
+[[params.footer.socialLink]]
+icon = "facebook"
+link = "https://facebook.com"
+
+[[params.footer.socialLink]]
+icon = "twitter"
+link = "https://twitter.com"
+
+[[params.footer.socialLink]]
+icon = "instagram"
+link = "https://instagram.com"
+
+[[params.footer.socialLink]]
+icon = "youtube"
+link = "https://youtube.com"
+
+theme = "restaurant-hugo"

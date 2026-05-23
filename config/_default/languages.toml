@@ -1,0 +1,8 @@
+# --------------------------
+# Tiếng Việt
+# --------------------------
+[vi]
+languageName = "Tiếng Việt"
+languageCode = "vi-vn"
+contentDir = "content"
+weight = 1

@@ -1,0 +1,7 @@
+######################## default configuration ####################
+baseURL = "/"
+languageCode = "vi-vn"
+title = "Restaurant 4P"
+theme = "restaurant-hugo"
+summaryLength = "10"
+pagination.pagerSize = 4

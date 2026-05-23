@@ -1,0 +1,31 @@
+############################## navigation ###############################
+
+[[main]]
+name = "Trang chủ"
+URL = "hero-area"
+weight = 1
+
+[[main]]
+name = "Giới thiệu"
+URL = "about-us"
+weight = 2
+
+[[main]]
+name = "Bài viết"
+URL = "blog"
+weight = 3
+
+[[main]]
+name = "Bảng giá"
+URL = "price"
+weight = 4
+
+[[main]]
+name = "Tin tức"
+URL = "subscribe"
+weight = 5
+
+[[main]]
+name = "Liên hệ"
+URL = "contact-us"
+weight = 6
